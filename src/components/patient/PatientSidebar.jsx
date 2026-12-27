@@ -31,6 +31,8 @@ const navigationGroups = [
         icon: LayoutDashboard
       },
       {
+        name: "Live monitoring", path: "/patient/monitor", icon: Activity
+      }, {
         name: "My Health",
         path: "/patient/health",
         icon: HeartPulse

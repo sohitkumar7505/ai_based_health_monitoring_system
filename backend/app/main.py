@@ -13,6 +13,7 @@ from sqlalchemy.orm import Session
 
 from .auth_routes import router as auth_router
 from .domain_routes import router as domain_router
+from .monitor import router as monitor_router
 from .database import Base, SessionLocal, engine, get_db
 from .models import ChatCitation, ChatMessage as StoredChatMessage, KnowledgeChunk, User
 from .rag import build_rag_context, retrieve_knowledge, seed_knowledge
@@ -122,6 +123,7 @@ app = FastAPI(
 
 app.include_router(auth_router)
 app.include_router(domain_router)
+app.include_router(monitor_router)
 
 allowed_origins = [
     origin.strip()

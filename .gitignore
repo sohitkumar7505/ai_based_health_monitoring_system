@@ -57,3 +57,6 @@ model/*.gguf
 
 # Reconstructed locally from the committed adapter_model.safetensors.part-* files
 ml/artifacts/final_adapter/adapter_model.safetensors
+
+__pycache__/
+.ruff_cache/

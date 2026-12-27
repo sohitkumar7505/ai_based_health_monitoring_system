@@ -3,6 +3,7 @@ import { HeartPulse, LayoutDashboard, Users, CalendarDays, LogOut, ChevronLeft, 
 import { useAuth } from "../../context/AuthContext";
 const items = [
  {name:"Overview",path:"/doctor/dashboard",icon:LayoutDashboard,end:true},
+ {name:"Live monitoring",path:"/doctor/monitor",icon:Activity},
  {name:"Patients",path:"/doctor/patients",icon:Users},
  {name:"Appointment Requests",path:"/doctor/appointments",icon:CalendarDays},
  {name:"Messages",path:"/doctor/messages",icon:MessageCircle},

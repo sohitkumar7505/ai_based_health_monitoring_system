@@ -1,3 +1,4 @@
+import Monitor from "./pages/Monitor";
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { AuthProvider } from "./context/AuthContext";
 import ProtectedRoute from "./components/common/ProtectedRoute";
@@ -40,6 +41,7 @@ function App() {
     <Route path="/patient" element={<ProtectedRoute allowedRole="patient"><PatientLayout /></ProtectedRoute>}>
       <Route index element={<Navigate to="/patient/dashboard" replace />} />
       <Route path="dashboard" element={<PatientDashboard />} />
+      <Route path="monitor" element={<Monitor />} />
       <Route path="health" element={<MyHealth />} />
       <Route path="analytics" element={<HealthAnalytics />} />
       <Route path="symptoms" element={<Symptoms />} />
@@ -61,6 +63,7 @@ function App() {
       <Route path="patients/:patientId" element={<PatientCare />} />
       <Route path="appointments" element={<DoctorAppointments />} />
       <Route path="messages" element={<DoctorMessages mode="doctor" />} />
+      <Route path="monitor" element={<Monitor doctor />} />
       <Route path="insights" element={<DoctorInsights />} />
       <Route path="profile" element={<DoctorProfile />} />
     </Route>

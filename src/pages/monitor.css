@@ -1,0 +1,118 @@
+.monitor {
+  max-width: 1120px;
+  margin: auto;
+  color: #193452;
+  overflow-wrap: anywhere;
+}
+.monitor header,
+.monitor nav,
+.monitor form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin: 16px 0;
+}
+.monitor header {
+  justify-content: space-between;
+}
+.monitor h1 {
+  font-size: clamp(24px, 4vw, 36px);
+  font-weight: 750;
+  letter-spacing: -0.03em;
+}
+.monitor h3 {
+  font-size: 19px;
+  font-weight: 650;
+  margin: 10px 0;
+}
+.monitor p {
+  margin: 12px 0;
+  line-height: 1.6;
+}
+.monitor section,
+.monitor article {
+  padding: 20px;
+  border: 1px solid #dde6ee;
+  background: white;
+  border-radius: 18px;
+  margin: 16px 0;
+}
+.monitor button,
+.monitor input,
+.monitor select,
+.monitor textarea {
+  font: inherit;
+  font-size: 14px;
+  padding: 10px 13px;
+  border-radius: 10px;
+  border: 1px solid #cbd9e5;
+  max-width: 100%;
+  background: white;
+  color: inherit;
+}
+.monitor button {
+  background: #096961;
+  color: white;
+  cursor: pointer;
+  border: none;
+  margin: 3px;
+}
+.monitor button:hover {
+  background: #154659;
+}
+.monitor button:disabled {
+  opacity: 0.55;
+}
+.monitor nav button[aria-pressed="false"] {
+  background: #e6edf4;
+  color: #193452;
+}
+.monitor textarea {
+  width: 100%;
+  min-height: 120px;
+  margin: 12px 0;
+}
+.monitor a {
+  color: #006964;
+  text-decoration: underline;
+}
+.monitor small {
+  display: block;
+  color: #51667b;
+  font-size: 13px;
+}
+.monitor strong {
+  display: block;
+  font-size: 25px;
+  margin: 8px 0;
+}
+.monitor .attention {
+  background: #fff4df;
+  border: 1px solid #efc782;
+  padding: 14px;
+  border-radius: 12px;
+}
+.mgrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+  gap: 12px;
+}
+.monitor summary {
+  cursor: pointer;
+  color: #076c63;
+}
+.monitor .log p {
+  border-top: 1px solid #dde6ee;
+  padding-top: 12px;
+}
+@media print {
+  body:has(.monitor)
+    :is(aside, nav, header, footer, button, .log, .monitor > p) {
+    display: none !important;
+  }
+  body:has(.monitor) .patient-main {
+    margin: 0;
+    width: 100%;
+  }
+}
